@@ -1,0 +1,17 @@
+.expense-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.expense-row:last-child { border-bottom: 0; }
+.amount { font-weight: 700; white-space: nowrap; }
+.table-wrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { text-align: left; font-size: .85rem; color: var(--muted); padding: .6rem .75rem; border-bottom: 2px solid var(--line); white-space: nowrap; }
+.table td { padding: .7rem .75rem; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.table tbody tr:hover { background: #f8fafc; }
+.actions { white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-bottom: 1rem; }
+.search { display: flex; align-items: center; gap: .4rem; border: 1px solid var(--line); border-radius: 10px; padding: 0 .7rem; background: #fff; }
+.search input { border: 0; outline: 0; padding: .5rem 0; font: inherit; min-width: 160px; }
+.inline { display: flex; align-items: center; gap: .4rem; font-size: .9rem; color: var(--muted); }
+.pagination { display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; gap: .5rem; flex-wrap: wrap; }
+.modal-backdrop { position: fixed; inset: 0; background: rgba(15, 27, 51, .5); display: grid; place-items: center; padding: 1rem; z-index: 60; }
+.modal { width: min(440px, 100%); display: grid; gap: .5rem; max-height: 90vh; overflow: auto; }
+.modal.wide { width: min(620px, 100%); }
